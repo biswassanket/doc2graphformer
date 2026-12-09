@@ -4,7 +4,7 @@ Graph-based semantic entity recognition and relation extraction for document ima
 
 ## Overview
 
-Souparni Mazumder, Sanket Biswas, Josep Llados Canet, Umapada Pal
+Souparni Mazumder, Sanket Biswas, Aniket Pal, Alloy Das, Umapada Pal, Josep Llados Canet
 
 ## Requirements and installation
 
