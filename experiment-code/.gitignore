@@ -1,0 +1,35 @@
+# system
+*.egg-info/
+*__pycache__/
+*.py[cod]
+*.eggs
+build
+.vscode
+cc.*
+*.DS_Store
+
+#user-defined
+DATA
+_old
+*.env
+outputs
+FUDGE
+configs/preprocessing.yaml
+esempi
+examples
+src/models/yolov5
+src/models/checkpoints
+prova*
+inference
+# local data and runs
+/data/
+/checkpoints/
+/.venv/
+/wandb/
+/logs/
+.ipynb_checkpoints/
+/Doc2Graph_Former_ICDAR_2025.pdf
+/models/
+/conversion.py
+/pyproject.toml
+/uv.lock
